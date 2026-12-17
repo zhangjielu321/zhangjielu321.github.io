@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jielu Zhang | Assistant Professor of Geography, Kennesaw State University | GeoAI</title>
+  <meta name="description" content="Jielu Zhang, Assistant Professor of Geography at Kennesaw State University. Research on GeoAI, spatially explicit machine learning, spatial causal inference, and explainable AI for health and environment.">
+  <meta name="author" content="Jielu Zhang">
+  <meta property="og:title" content="Jielu Zhang — GeoAI & Health Geography">
+  <meta property="og:description" content="Assistant Professor of Geography, Kennesaw State University. GeoAI, spatial causal AI, explainable AI for health.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zhangjielu321.github.io/">
+  <meta property="og:image" content="https://zhangjielu321.github.io/images/profile.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="Jielu Zhang, GeoAI, spatially explicit machine learning, spatial causal inference, explainable AI, health geography, GIScience, Kennesaw State University">
+  <link rel="canonical" href="https://zhangjielu321.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jielu Zhang",
+    "url": "https://zhangjielu321.github.io/",
+    "image": "https://zhangjielu321.github.io/images/profile.jpg",
+    "jobTitle": "Assistant Professor of Geography",
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "Kennesaw State University" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Georgia" },
+      { "@type": "CollegeOrUniversity", "name": "Nanjing Forestry University" },
+      { "@type": "CollegeOrUniversity", "name": "Hunan Agricultural University" }
+    ],
+    "award": "AAG William L. Garrison Award for Best Dissertation in Computational Geography (2026)",
+    "knowsAbout": ["GeoAI", "Spatially Explicit Machine Learning", "Geospatially Explainable AI", "Spatial Causal Inference", "GIScience for Health"],
+    "sameAs": ["https://github.com/zhangjielu321"]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2314213d'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='white' font-family='Georgia'>JZ</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ======================= NAV ======================= -->
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Jielu Zhang</a>
+    <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#research">Projects</a></li>
+      <li><a href="#grants">Grants</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#honors">Honors</a></li>
+      <li><a href="#service">Service</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ======================= HERO / ABOUT ======================= -->
+<header class="hero" id="top">
+  <!-- decorative topographic contours -->
+  <svg class="contours" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#0f7c8c" stroke-opacity="0.13" stroke-width="1.2">
+      <path d="M980 70c90 10 170 60 180 140s-60 150-160 160-200-30-220-110 110-200 200-190z"/>
+      <path d="M985 105c70 8 130 50 138 110s-50 112-125 120-150-25-165-85 82-152 152-145z"/>
+      <path d="M990 140c50 6 92 36 98 78s-36 80-88 85-105-18-115-60 56-108 105-103z"/>
+      <path d="M995 175c30 4 55 22 58 48s-22 48-52 50-62-10-68-36 33-66 62-62z"/>
+      <path d="M1000 205c14 2 25 10 26 22s-10 22-24 23-28-5-30-17 15-30 28-28z"/>
+      <path d="M560 560c40-90 160-120 260-90s150 120 260 110 160-40 200-30"/>
+      <path d="M600 600c40-80 140-100 225-75s140 105 240 95 150-35 190-25"/>
+      <path d="M-20 420c120-40 220 20 320 0s160-90 260-80"/>
+      <path d="M-20 460c120-30 230 25 330 5s170-80 270-70"/>
+      <path d="M-20 500c120-20 240 30 340 10s180-70 280-60"/>
+    </g>
+  </svg>
+
+  <div class="wrap" id="about">
+    <div class="avatar-col">
+      <!-- Replace images/profile.jpg with your headshot (square, ≥ 500×500 px) -->
+      <img class="avatar" src="images/profile.jpg" alt="Portrait of Jielu Zhang"
+           onerror="this.outerHTML='<div class=&quot;avatar avatar-fallback&quot;>JZ</div>'">
+      <div class="profile-links">
+        <a class="icon-btn" href="mailto:jzhang61@kennesaw.edu" title="Email">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>Email</a>
+        <!-- TODO: paste your Google Scholar profile URL -->
+        <a class="icon-btn" href="https://scholar.google.com/" target="_blank" rel="noopener" title="Google Scholar">
+          <svg viewBox="0 0 24 24"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.84 3.94A8 8 0 0 1 12 9a8 8 0 0 1 7.16 4.44L24 9.5z"/></svg>Scholar</a>
+        <a class="icon-btn" href="https://github.com/zhangjielu321" target="_blank" rel="noopener" title="GitHub">
+          <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
+        <!-- TODO: paste your LinkedIn URL -->
+        <a class="icon-btn" href="https://www.linkedin.com/" target="_blank" rel="noopener" title="LinkedIn">
+          <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+
+    <div>
+      <h1>Jielu Zhang</h1>
+      <p class="title">Assistant Professor of Geography</p>
+      <p class="affil">Department of Geography &amp; Anthropology · Kennesaw State University · Kennesaw, Georgia</p>
+
+      <div class="award-banner">
+        <svg viewBox="0 0 24 24"><path d="M12 2 9.2 8.6 2 9.2l5.5 4.7L5.8 21 12 17.3 18.2 21l-1.7-7.1L22 9.2l-7.2-.6z"/></svg>
+        <span><strong style="color:#7a5716">AAG 2026 William L. Garrison Award</strong> for Best Dissertation in Computational Geography</span>
+      </div>
+
+      <div class="bio">
+        <p>I am an Assistant Professor in the Department of Geography &amp; Anthropology at Kennesaw State University. My research develops <strong>spatially explicit, explainable, and causal artificial intelligence (GeoAI)</strong> to understand how place shapes health and environmental outcomes — and to turn those insights into actionable, geographically targeted interventions.</p>
+        <p>Before joining KSU, I was a Postdoctoral Fellow at the <a href="https://gis.harvard.edu/" target="_blank" rel="noopener">Center for Geographic Analysis</a> and the Institute for Quantitative Social Science at <strong>Harvard University</strong>. I received my Ph.D. in Geography and M.S. in Computer Science from the <strong>University of Georgia</strong>, where I worked in the GIScience for Health and Environment Analytics Lab and the Spatially Explicit Artificial Intelligence (SEAI) Lab. My work appears in venues such as <em>IJGIS</em>, <em>Transactions in GIS</em>, <em>JAHA</em>, NeurIPS, ICLR, SIGIR, and AAAI.</p>
+      </div>
+
+      <div class="info-panel">
+        <div>
+          <h3>Research Interests</h3>
+          <ul class="interests">
+            <li>GeoAI &amp; Spatially Explicit Machine Learning</li>
+            <li>Geospatially Explainable AI</li>
+            <li>Spatially Explicit Deep Learning&ndash;Based Causal Inference</li>
+            <li>GIScience for Health</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <dl class="contact-mini">
+            <dt>Address</dt>
+            <dd>Department of Geography &amp; Anthropology<br>Kennesaw State University<br>Kennesaw, Georgia, USA</dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:jzhang61@kennesaw.edu">jzhang61@kennesaw.edu</a></dd>
+          </dl>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="num">518+</div><div class="lbl">Citations</div></div>
+        <div class="stat"><div class="num">9</div><div class="lbl">h-index</div></div>
+        <div class="stat"><div class="num" id="pub-count">17</div><div class="lbl">Publications</div></div>
+        <div class="stat"><div class="num">$55K</div><div class="lbl">Funding as PI</div></div>
+      </div>
+
+      <!-- OPTIONAL recruiting note (like many GeoAI faculty sites). Uncomment and edit if you are recruiting.
+      <div class="recruit">
+        <svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+        <span><strong>Prospective students:</strong> I am looking for motivated students interested in GeoAI, spatial causal AI, and health geography. Please email me your CV and research interests.</span>
+      </div>
+      -->
+    </div>
+  </div>
+</header>
+
+<!-- ======================= NEWS ======================= -->
+<section class="block" id="news">
+  <div class="wrap">
+    <div class="section-head"><h2>News</h2></div>
+    <ul class="news">
+      <li><span class="date">Aug 2026</span><span><span class="tag-new">NEW</span>Joined <strong>Kennesaw State University</strong> as Assistant Professor of Geography.</span></li>
+      <li><span class="date">2026</span><span>Received the KSU <strong>Research Excellence and Impact Award</strong> ($35,000) for <em>Toward Generalizable Spatiotemporal Causal AI for Epidemiology</em>.</span></li>
+      <li><span class="date">2026</span><span>Received the KSU Intradepartmental Research Initiative Grant and First-Year Scholars Program Grant.</span></li>
+      <li><span class="date">May 2026</span><span>Taught the <em>Using Python for Geospatial Analysis and Visualization</em> workshop at Harvard CGA, and gave an invited talk at UGA Geography.</span></li>
+      <li><span class="date">Mar 2026</span><span>Received the <strong>AAG William L. Garrison Award</strong> for Best Dissertation in Computational Geography.</span></li>
+      <li><span class="date">Mar 2026</span><span>Invited talk on <em>SpatialCausal</em> at Texas A&amp;M University, Institute for Healthcare Access.</span></li>
+      <li><span class="date">2026</span><span><em>SpatialCausal</em> and <em>SpaCE</em> published in <strong>IJGIS</strong>; our systematic review of Generative AI in GIScience published in <strong>Transactions in GIS</strong>.</span></li>
+      <li><span class="date">2025</span><span><em>LocDiffusion</em> accepted to <strong>NeurIPS 2025</strong>; <em>Mind Control Through Causal Inference</em> accepted to <strong>ICLR 2025</strong>.</span></li>
+      <li><span class="date">2025</span><span>Appointed <strong>Associate Editor</strong> of the <em>International Journal of Health Geographics</em>, and Guest Editor for <em>IEEE GRSM</em>.</span></li>
+      <li><span class="date">Jul 2025</span><span>Invited talk at Harvard IQSS, and taught Applied Generative AI and AI in Healthcare Analytics at the Harvard CGA Workshop on Spatiotemporal Innovation.</span></li>
+      <li><span class="date">May 2025</span><span>Completed my Ph.D. at UGA and joined <strong>Harvard University</strong> as a Postdoctoral Fellow.</span></li>
+      <li><span class="date">2024</span><span><em>Img2Loc</em> published at <strong>SIGIR 2024</strong>; <em>TorchSpatial</em> at <strong>NeurIPS 2024</strong> (Datasets &amp; Benchmarks).</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================= EXPERIENCE + EDUCATION ======================= -->
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="section-head"><h2>Academic Appointments</h2></div>
+    <div class="org-list">
+        <div class="org current">
+          <div class="logo ksu"><img loading="lazy" src="images/logos/ksu.svg" alt="Kennesaw State University logo" onerror="this.remove()"><span class="logo-txt">KSU</span></div>
+          <div><div class="role">Assistant Professor of Geography</div><div class="orgname">Department of Geography &amp; Anthropology, Kennesaw State University</div><div class="detail">Kennesaw, Georgia</div></div>
+          <div class="when">Aug 2026 – Present</div>
+        </div>
+        <div class="org">
+          <div class="logo harvard"><img loading="lazy" src="images/logos/harvard.png" alt="Harvard University seal" onerror="this.remove()"><span class="logo-txt">H</span></div>
+          <div><div class="role">Postdoctoral Fellow</div><div class="orgname">Center for Geographic Analysis · Institute for Quantitative Social Science, Harvard University</div><div class="detail">Cambridge, Massachusetts</div></div>
+          <div class="when">May 2025 – Jul 2026</div>
+        </div>
+        <div class="org">
+          <div class="logo uga"><img loading="lazy" src="images/logos/uga.png" alt="University of Georgia logo" onerror="this.remove()"><span class="logo-txt">UGA</span></div>
+          <div><div class="role">Graduate Research Assistant</div><div class="orgname">GIScience for Health and Environment Analytics Lab · Spatially Explicit Artificial Intelligence (SEAI) Lab, University of Georgia</div><div class="detail">Athens, Georgia · NIH-NIMHD funded research</div></div>
+          <div class="when">Aug 2021 – May 2025</div>
+        </div>
+    </div>
+
+    <div class="section-head" style="margin-top:48px"><h2>Industry Experience</h2></div>
+    <div class="org-list">
+        <div class="org">
+          <div class="logo paii"><img loading="lazy" src="images/logos/paii.png" alt="" onerror="this.remove()"><span class="logo-txt">PAII</span></div>
+          <div><div class="role">AI Research Intern</div><div class="orgname">PAII Inc. — Remote Sensing Foundation Model Development</div><div class="detail">Palo Alto, California</div></div>
+          <div class="when">May – Aug 2024</div>
+        </div>
+    </div>
+
+    <div class="section-head" style="margin-top:48px"><h2>Education</h2></div>
+    <div class="org-list">
+        <div class="org">
+          <div class="logo uga"><img loading="lazy" src="images/logos/uga.png" alt="University of Georgia logo" onerror="this.remove()"><span class="logo-txt">UGA</span></div>
+          <div><div class="role">Ph.D. in Geography</div><div class="orgname">University of Georgia</div><div class="detail">Dissertation: <em>Using Geospatial Analysis and Explainable Machine Learning to Examine Risk Factors of Out-of-Hospital Cardiac Arrest Survival Outcome</em> · <strong>AAG William L. Garrison Award</strong></div></div>
+          <div class="when">2021 – 2025</div>
+        </div>
+        <div class="org">
+          <div class="logo uga"><img loading="lazy" src="images/logos/uga.png" alt="University of Georgia logo" onerror="this.remove()"><span class="logo-txt">UGA</span></div>
+          <div><div class="role">M.S. in Computer Science</div><div class="orgname">University of Georgia</div><div class="detail">Thesis: <em>Text2Seg — Remote Sensing Image Semantic Segmentation via Text-Guided Visual Foundation Models</em></div></div>
+          <div class="when">2023 – 2025</div>
+        </div>
+        <div class="org">
+          <div class="logo nfu"><img loading="lazy" src="images/logos/nfu.svg" alt="Nanjing Forestry University badge" onerror="this.remove()"><span class="logo-txt">NFU</span></div>
+          <div><div class="role">M.A. in Landscape Architecture</div><div class="orgname">Nanjing Forestry University</div><div class="detail">Thesis: <em>Estimating the Association between Perceived Built Environmental Factors and Physical Activity</em></div></div>
+          <div class="when">2017 – 2020</div>
+        </div>
+        <div class="org">
+          <div class="logo hau"><img loading="lazy" src="images/logos/hau.svg" alt="Hunan Agricultural University logo" onerror="this.remove()"><span class="logo-txt">HAU</span></div>
+          <div><div class="role">B.A. in Landscape Architecture</div><div class="orgname">Hunan Agricultural University</div><div class="detail">Valedictorian</div></div>
+          <div class="when">2012 – 2016</div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PUBLICATIONS ======================= -->
+<section class="block" id="publications">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Publications</h2>
+      <span class="aside">Full list on <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a></span>
+    </div>
+    <div class="pub-tools">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="first">First / Co-first author</button>
+      <button class="filter-btn" data-filter="journal">Journal</button>
+      <button class="filter-btn" data-filter="conference">Conference</button>
+      <button class="filter-btn" data-filter="workshop">Workshop</button>
+      <input id="pub-search" class="pub-search" type="search" placeholder="Search title, author, venue…">
+    </div>
+    <p class="legend">* Corresponding author &nbsp;·&nbsp; † Equal contribution</p>
+    <div id="pub-list"></div>
+  </div>
+</section>
+
+<!-- ======================= RESEARCH PROJECTS ======================= -->
+<section class="block" id="research">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Selected Research Projects</h2>
+      <span class="aside">A few highlights &mdash; see <a href="#publications">Publications</a> for the full body of work</span>
+    </div>
+    <p class="section-note">This section highlights selected projects only. My broader work also spans LLM-based spatial retrieval-augmented generation, remote sensing foundation models (Text2Seg), image geolocalization (Img2Loc, LocDiffusion), spatial optimization of AED placement, and cardiovascular health disparities.</p>
+    <div class="projects">
+      <article class="project">
+        <div><div class="fig"><img src="images/projects/spatialcausal.png" alt="SpatialCausal model architecture, Figure 4 in IJGIS 2026 (click to enlarge)" title="Click to view full size" onclick="window.open(this.src)" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"><span class="fig-venue">IJGIS 2026</span><span class="fig-label">SpatialCausal</span></div>
+          <div class="fig-caption">Figure 4. The SpatialCausal model (Zhang et al., 2026, <em>IJGIS</em>). Click to enlarge.</div></div>
+        <div>
+          <h3>SpatialCausal: A Spatially-Aware Causal Inference Deep Learning Model for OHCA Survival Prediction</h3>
+          <div class="period">May 2024 – Apr 2025 · NIH-NIMHD R01 MD013886</div>
+          <div class="tech"><span>GeoAI</span><span>Deep Learning</span><span>Causal Inference</span><span>Python</span></div>
+          <p>Traditional machine learning often fails to address confounding bias in observational health data. SpatialCausal learns balanced representations that explicitly integrate spatial, non-spatial, and unmeasured confounders, enabling accurate estimation of spatially varying causal effects. Applied to out-of-hospital cardiac arrest (OHCA) survival, it surpasses state-of-the-art approaches and adapts to diverse geospatial disease scenarios.</p>
+          <div class="links"><a class="pill" href="https://doi.org/10.1080/13658816.2025.2611981" target="_blank" rel="noopener">Paper</a></div>
+        </div>
+      </article>
+      <article class="project">
+        <div><div class="fig"><img src="images/projects/space.png" alt="SpaCE framework, Figure 1 in IJGIS 2026 (click to enlarge)" title="Click to view full size" onclick="window.open(this.src)" onload="this.parentNode.classList.add('has-img')" onerror="this.remove()"><span class="fig-venue">IJGIS 2026</span><span class="fig-label">SpaCE</span></div>
+          <div class="fig-caption">Figure 1. The SpaCE framework (Zhang et al., 2026, <em>IJGIS</em>). Click to enlarge.</div></div>
+        <div>
+          <h3>SpaCE: A Spatial Counterfactual Explainable Deep Learning Model for Predicting OHCA Survival</h3>
+          <div class="period">Jun 2022 – May 2023 · NIH-NIMHD R01 MD013886</div>
+          <div class="tech"><span>GeoAI</span><span>Explainable ML</span><span>Counterfactuals</span><span>Python</span></div>
+          <p>SpaCE pairs a spatially explicit health outcome predictor with prototype-guided counterfactual explanations, generating minimal-change examples with opposite outcomes. Generalizing these counterfactuals reveals each variable&rsquo;s impact at the county level&mdash;showing, for example, how shortening EMS response times could have saved certain patients.</p>
+          <div class="links"><a class="pill" href="https://doi.org/10.1080/13658816.2024.2443757" target="_blank" rel="noopener">Paper</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= GRANTS ======================= -->
+<section class="block" id="grants">
+  <div class="wrap">
+    <div class="section-head"><h2>Grants &amp; Funding</h2></div>
+    <div class="list">
+      <div class="item">
+        <h3>Research Excellence and Impact Award · Kennesaw State University <span class="amount">$35,000</span></h3>
+        <span class="when">2026 – 2027</span>
+        <div class="sub"><em>Toward Generalizable Spatiotemporal Causal AI for Epidemiology: Establishing the Spatial Causal Foundation</em></div>
+      </div>
+      <div class="item">
+        <h3>Intradepartmental Research Initiative Grant · Kennesaw State University <span class="amount">$5,000</span></h3>
+        <span class="when">2026 – 2027</span>
+        <div class="sub"><em>Uncertainty-Aware Spatial Causal AI for Environmental and Geographic Disparities in Lung Cancer Mortality</em></div>
+      </div>
+      <div class="item">
+        <h3>First-Year Scholars Program Grant · Kennesaw State University <span class="amount">$5,000</span></h3>
+        <span class="when">2026 – 2027</span>
+        <div class="sub"><em>Using Explainable Machine Learning to Estimate Geospatial Disparities in the Effects of Social Determinants of Health on Cardiovascular Disease Mortality</em></div>
+      </div>
+      <div class="item">
+        <h3>GCP Research Grant · Google Cloud <span class="amount">$5,000</span></h3>
+        <span class="when">2025 – 2026</span>
+        <div class="sub"><em>Enhancing Out-of-Hospital Cardiac Arrest Outcome Prediction Using LLMs and Retrieval-Augmented Generation</em></div>
+      </div>
+      <div class="item">
+        <h3>Sustainability Grant (Graduate Student PI) · University of Georgia <span class="amount">$5,000</span></h3>
+        <span class="when">2024 – 2025</span>
+        <div class="sub"><em>Enhancing Health Equity: Improving Access to Automated External Defibrillators at the University of Georgia</em></div>
+      </div>
+    </div>
+
+    <h3 class="sub-h" style="margin-top:36px">Research participation</h3>
+    <ul class="plain">
+      <li><strong>NIH-NIMHD R01 MD013886-01</strong> — Rural–Urban Cardiovascular Disease Disparities <span class="yr">(2021 – 2024)</span></li>
+      <li><strong>NIH-NIMHD 3R01MD013886-05S1</strong> (via New York University) — Alzheimer's Disease and Related Dementias <span class="yr">(2023 – 2024)</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================= TALKS ======================= -->
+<section class="block" id="talks">
+  <div class="wrap">
+    <div class="section-head"><h2>Talks &amp; Presentations</h2></div>
+    <div class="two-col">
+      <div>
+        <h3 class="sub-h">Invited talks</h3>
+        <ul class="plain">
+          <li><strong>University of Georgia</strong>, Department of Geography — Mindful Writing Workshop for Geographers <span class="yr">· May 2026</span></li>
+          <li><strong>Texas A&amp;M University</strong>, Institute for Healthcare Access, AI Across Disciplines — <em>SpatialCausal</em> <span class="yr">· Mar 2026</span></li>
+          <li><strong>Harvard University</strong>, IQSS, GeoAI in Healthcare Analytics — <em>SpaCE</em> <span class="yr">· Jul 2025</span></li>
+          <li><strong>PHUSE</strong> — Explainable AI in Healthcare <span class="yr">· Dec 2024</span></li>
+          <li><strong>NYU Grossman Long Island School of Medicine</strong> — Spatiotemporal Optimization for AED Placement <span class="yr">· May 2023</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="sub-h">Conference presentations</h3>
+        <div class="pres-year">2026</div>
+        <ul class="pres">
+          <li><strong>SpatialCausal: A spatially-aware causal inference deep learning model for OHCA survival prediction.</strong> <span class="venue-i">UCGIS Symposium 2026, Research Highlights: Advances in GeoAI and Spatial Modeling, University of Maryland, College Park</span></li>
+          <li><strong>Using geospatial analysis and explainable machine learning to examine risk factors of OHCA survival.</strong> <span class="venue-i">AAG Annual Meeting, Marble Fund Award Presentations, San Francisco</span></li>
+          <li><strong>SpatialCausal: A spatially-aware causal inference deep learning model for OHCA survival prediction.</strong> <span class="venue-i">AAG Annual Meeting, Causal Analysis in Geography: New Methods and Approaches, San Francisco</span></li>
+        </ul>
+        <div class="pres-year">2025</div>
+        <ul class="pres">
+          <li><strong>SpaCE: A spatial counterfactual explainable deep learning model for predicting OHCA survival outcome.</strong> <span class="venue-i">AGU Fall Meeting, GH22A: Data to Action — Creating the Tools to Unlock GeoHealth Science (Oral), New Orleans</span></li>
+          <li><strong>Spatially explicit counterfactual explanation method for predicting health outcomes: A case study on cardiac arrest survival.</strong> <span class="venue-i">AAG GeoAI and Deep Learning Symposium, Detroit</span></li>
+          <li>Arabadjian M*, <strong>Zhang J</strong>, Zhang D, Islam S. <strong>Social determinants and healthcare utilization among adults with hypertrophic cardiomyopathy: data from the All of Us Research Program.</strong> <span class="venue-i">AHA Resuscitation Science Symposium (Circulation 150, Suppl 1)</span></li>
+        </ul>
+        <div class="pres-year">2023</div>
+        <ul class="pres">
+          <li><strong>Explainable AI (XAI) for survival prediction after cardiac arrest and intervention analysis.</strong> <span class="venue-i">AAG GeoAI and Deep Learning Symposium, Denver</span></li>
+          <li><strong>Automated external defibrillator placement optimization.</strong> <span class="venue-i">University of Georgia GIS Day, Athens, Georgia</span></li>
+        </ul>
+        <div class="pres-year">2021</div>
+        <ul class="pres">
+          <li><strong>Spatio-temporal optimization for automated external defibrillator placement.</strong> <span class="venue-i">CPGIS (online)</span></li>
+        </ul>
+        <div class="pres-year">2019</div>
+        <ul class="pres">
+          <li><strong>Suitability evaluation of university facilities layout based on demand characteristics.</strong> <span class="venue-i">Jiangsu Geographic Big Data Conference, Nanjing Normal University — Third Place, Best Paper</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TEACHING ======================= -->
+<section class="block" id="teaching">
+  <div class="wrap">
+    <div class="section-head"><h2>Teaching</h2></div>
+    <div class="list">
+      <div class="item">
+        <h3>GEOG 1110 · Digital Earth</h3><span class="when">Fall 2026</span>
+        <div class="sub">Instructor, Kennesaw State University — GIS, GPS, cartography, spatial analysis, and remote sensing with ArcGIS Online, Google Earth, and satellite imagery.</div>
+      </div>
+      <div class="item">
+        <h3>Using Python for Geospatial Analysis and Visualization (Workshop)</h3><span class="when">May 2026</span>
+        <div class="sub">Instructor, Center for Geographic Analysis, Harvard University — processing, integrating, analyzing, and mapping health data with Python and Google Colab.</div>
+        <blockquote class="quote">“She was very patient and knowledgeable in this topic. I enjoyed it.” — Workshop participant</blockquote>
+      </div>
+      <div class="item">
+        <h3>Workshop on Spatiotemporal Innovation</h3><span class="when">Jul 2025</span>
+        <div class="sub">Instructor, Center for Geographic Analysis, Harvard University — <em>Applied Generative AI: LLMs with Hands-On Coding</em> and <em>AI in Healthcare Analytics</em>.</div>
+      </div>
+      <div class="item">
+        <h3>GEOG 4/6590 · Programming for Geographic Information Science</h3><span class="when">Fall 2024</span>
+        <div class="sub">Teaching Assistant, University of Georgia</div>
+        <blockquote class="quote">“Jielu was always happy to help and could figure out any computer problem we had.” — Student</blockquote>
+      </div>
+      <div class="item">
+        <h3>GEOG 4/6410 · Cartographic Visualization Methods</h3><span class="when">Spring 2024</span>
+        <div class="sub">Teaching Assistant, University of Georgia</div>
+        <blockquote class="quote">“Jielu was super helpful and always made it clear. It really felt like she was in our corner the whole time.” — Student</blockquote>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= HONORS ======================= -->
+<section class="block" id="honors">
+  <div class="wrap">
+    <div class="section-head"><h2>Honors &amp; Awards</h2></div>
+    <div class="honors-list">
+        
+        <ul class="plain">
+          <li><strong>William L. Garrison Award</strong> for Best Dissertation in Computational Geography, AAG <span class="yr">· 2026</span></li>
+          <li>Third Place, Best Paper, Jiangsu Geographic Big Data Conference <span class="yr">· 2019</span></li>
+          <li>Corporate Scholarship, Jingqiao Landscape Design Co. <span class="yr">· 2016</span></li>
+          <li>National Scholarship, Hunan Agricultural University <span class="yr">· 2014</span></li>
+          <li>Outstanding Student Award &amp; Outstanding Volunteer, Hunan Agricultural University <span class="yr">· 2014</span></li>
+        </ul>
+      </div>
+  </div>
+</section>
+
+<!-- ======================= SERVICE ======================= -->
+<section class="block" id="service">
+  <div class="wrap">
+    <div class="section-head"><h2>Professional Service</h2></div>
+    <div class="service-cols">
+      <div><h3 class="sub-h">Editorial</h3>
+        <ul class="plain">
+          <li><strong>Associate Editor</strong>, <em>International Journal of Health Geographics</em> <span class="yr">· 2025 – present</span></li>
+          <li><strong>Guest Editor</strong>, <em>IEEE Geoscience and Remote Sensing Magazine</em>, Special Issue on Earth Observation Foundation Models <span class="yr">· 2025 – present</span></li>
+          <li><strong>Program Committee</strong>, CaGIS 2026 Conference, St. Louis <span class="yr">· 2026</span></li>
+        </ul></div>
+      <div><h3 class="sub-h">Journal reviewer</h3>
+        <p style="font-size:0.94rem;margin-top:0">IJGIS · International Journal of Health Geographics · Transactions in GIS · ISPRS Journal of Photogrammetry and Remote Sensing · JAG · Computational Urban Science · ISPRS IJGI · Humanities and Social Sciences Communications</p></div>
+      <div><h3 class="sub-h" style="margin-top:22px">Memberships</h3>
+        <p style="font-size:0.94rem;margin-top:0">AAG · AGU · American Heart Association · CPGIS</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section class="block" id="contact">
+  <div class="wrap">
+    <div class="section-head"><h2>Contact</h2></div>
+    <div class="contact-grid">
+      <div>
+        <p>I welcome conversations about collaboration in GeoAI, spatial causal inference, and health geography, as well as inquiries from prospective students.</p>
+      </div>
+      <div class="contact-card">
+        <p><strong>Jielu Zhang, Ph.D.</strong></p>
+        <p>Department of Geography &amp; Anthropology<br>Kennesaw State University<br>Kennesaw, GA, USA</p>
+        <p><a href="mailto:jzhang61@kennesaw.edu">jzhang61@kennesaw.edu</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year">2026</span> Jielu Zhang · Last updated December 2026
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
